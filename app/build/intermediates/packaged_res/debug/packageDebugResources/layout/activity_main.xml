@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/weatherapp"
+    android:padding="20dp">
+
+    <!-- 🔍 Search Bar -->
+    <LinearLayout
+        android:id="@+id/searchLayout"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_search"
+        android:padding="10dp"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/editCity"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="Search city..."
+            android:textColor="#040303"
+            android:textColorHint="#10100F"
+            android:textSize="16sp"
+            android:background="@null"
+            android:inputType="textCapWords"/>
+
+        <ImageView
+            android:id="@+id/btnSearch"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@android:drawable/ic_menu_search"
+            app:tint="#E91E63"/>
+    </LinearLayout>
+
+    <!-- 🌆 City Name -->
+    <TextView
+        android:id="@+id/txtCity"
+        android:layout_below="@id/searchLayout"
+        android:layout_marginTop="30dp"
+        android:layout_centerHorizontal="true"
+        android:text="City"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FF5722"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- 🌡 Temperature -->
+    <TextView
+        android:id="@+id/txtTemp"
+        android:layout_below="@id/txtCity"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:text="30°C"
+        android:textSize="80sp"
+        android:textStyle="bold"
+        android:textColor="#FFD54F"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- 🌤 Condition -->
+    <TextView
+        android:id="@+id/txtCondition"
+        android:layout_below="@id/txtTemp"
+        android:layout_marginTop="5dp"
+        android:layout_centerHorizontal="true"
+        android:text="Clear Sky"
+        android:textSize="18sp"
+        android:textColor="#03A9F4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- 🌥 Weather Icon -->
+    <ImageView
+        android:id="@+id/imgWeather"
+        android:layout_below="@id/txtCondition"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:contentDescription="Weather Icon"/>
+
+    <!-- ⏳ Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/card_bg"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:weightSum="2"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/txtWind"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Wind: 5 m/s"
+            android:textSize="16sp"
+            android:textColor="#165B19"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/txtHumidity"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Humidity: 60%"
+            android:textSize="16sp"
+            android:textColor="#155918"
+            android:gravity="center"/>
+
+    </LinearLayout>
+</RelativeLayout>

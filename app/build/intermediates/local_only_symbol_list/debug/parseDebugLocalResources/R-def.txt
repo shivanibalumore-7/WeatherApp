@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color cloudGrey
+color darkBlue
+color rainBlue
+color skyBlue
+color sunnyYellow
+color white
+drawable bg_search
+drawable card_bg
+drawable edit_text_bg
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable weatherapp
+id btnSearch
+id editCity
+id imgWeather
+id progressBar
+id searchLayout
+id txtCity
+id txtCondition
+id txtHumidity
+id txtTemp
+id txtWind
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.Weather
+style Theme.Weather
+xml backup_rules
+xml data_extraction_rules
